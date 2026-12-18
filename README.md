@@ -48,6 +48,9 @@
 
 ##### 03 · Credentials
 
+- <sub><strong>정보처리기사</strong><br>
+  2026 · 한국산업인력공단</sub>
+
 - <sub><strong>SQL 개발자 (SQLD)</strong><br>
   2021 · 한국데이터산업진흥원</sub>
 
